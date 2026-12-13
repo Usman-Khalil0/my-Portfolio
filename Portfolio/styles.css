@@ -211,10 +211,10 @@ section {
 .about-image img {
   width: 100%;
   max-width: 320px;
+  height:450px;
   border-radius: 20px;
   border: 2px solid var(--border-glass);
   background: var(--bg-secondary);
-  aspect-ratio: 1 / 1;
   object-fit: cover;
   box-shadow: 0 20px 60px rgba(102, 126, 234, 0.15);
 }
